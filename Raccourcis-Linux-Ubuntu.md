@@ -1,0 +1,21 @@
+## Les raccourcis par default
+
+- Maximiser une fenêtre : **ALT + F10**
+- Réduire la fenêtre : **ALT + F9**
+- Verrouiller l'écran : **ctrl + alt + l**
+- Redimensionner la fenêtre : **alt + f8**
+- Basculer sur un autre bureau : **ctrl + alt + fleche**
+- Supprimer un fichier : **maj + suppr**
+- Afficher les fichiers cachés : **ctrl + h**
+- Apparaître le menu de fenêtre : **alt + espace**
+- Fermer une application : **ctrl + q**
+- Fermer un document : **ctrl + w**
+- Imprimer : **ctrl + p** 
+- Copier : **ctrl + c**
+- Coller : **ctrl + v**
+- Couper : **ctrl + x**
+- Sélectionner tout : **ctrl + a**
+- Créer un nouveau dossier : **ctrl + shift + n**
+- Créer un nouveau document : **ctrl + n**
+- Ouvrir un nouveau document : **ctrl + o**
+- Sauvegarder un document : **ctrl + s**
