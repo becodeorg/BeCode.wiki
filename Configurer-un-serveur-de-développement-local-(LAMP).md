@@ -1,0 +1,37 @@
+Voici comment créer un environnement de développement complet, incluant
+- Apache (le serveur web)
+- MySQL (le serveur de bases de données)
+- PHP (logiciel Middleware (comparable à python, ruby, asp, ...)
+
+1. Vérifie que ton système est à jour
+
+`sudo apt-get update`
+
+2. Installe le package complet
+`sudo apt-get install lamp-server`
+
+Il y aura une invitation à indiquer un mot de passe pour mysql. Crées-en un, note le quelque part où tu le retrouveras facilement en temps utile (evernote, google docs...) .
+
+3. Teste que ton serveur Apache fonctionne en allant sur [http://localhost/](http://localhost/) 
+4. Teste que PHP fonctionne en créant un fichier :
+`sudo touch /var/www/html/info.php` 
+`sudo nano /var/www/html/info.php`  
+5. Mets ceci dans le fichier: 
+```php 
+<?php 
+// Cette fonction génère une liste renseignant pleins d'infos utiles sur ta version de PHP et sa configuration
+phpinfo(); 
+``` 
+6. CTRL+C pour quitter nano
+7. Teste en visitant http://localhost/info.php  Tu devrais voir la page d'info de PHP. Il te permet également de voir où se trouve le fichier de configuration de php (`php.ini`) pour le cas où tu as besoin de le modifier.
+
+Voilà!
+
+## Source et informations complémentaires
+https://www.jackreichert.com/2014/08/setting-up-an-ubuntu-desktop-lamp-development-server/ 
+
+
+
+
+
+
