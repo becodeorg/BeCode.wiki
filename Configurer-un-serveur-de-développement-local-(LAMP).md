@@ -1,4 +1,17 @@
+## Uniquement php
+
+Si tu dois juste tester un script PHP, tu peux simplement installer php
+
+`sudo apt-get install php7.1`
+
+ puis lancer le serveur inclut via
+
+` php -S localhost:8000 -t /chemin/vers/le/dossier/a/servir/ ` 
+
+## Environnement LAMP complet
+
 Voici comment créer un environnement de développement complet, incluant
+- Linux (déjà là puisque Ubuntu est une distribution de Linux)
 - Apache (le serveur web)
 - MySQL (le serveur de bases de données)
 - PHP (logiciel Middleware (comparable à python, ruby, asp, ...)
@@ -28,6 +41,7 @@ phpinfo();
 Voilà!
 
 ## Source et informations complémentaires
+Notamment pour terminer la configuration de mySQL et créer ta première base de données
 https://www.jackreichert.com/2014/08/setting-up-an-ubuntu-desktop-lamp-development-server/ 
 
 
