@@ -1,6 +1,6 @@
 * **ls** Liste le contenu d'un répertoire (ou dossier).
     * **ls -a** Affiche également les fichiers cachés.
-    * **ls -l** Affiche plus d'informations sur le contenu.
+    * **ls -l** Affiche plus d'informations sur le contenu. (équivalent plus simple: `ll`)
     * **ls -t** Affiche le tout par ordre de modification.
     * **ls -alt** Combine -a -l -t 
 
