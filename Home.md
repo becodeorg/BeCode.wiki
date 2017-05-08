@@ -1,1 +1,1 @@
-Welcome to the becode wiki!
+Ce Wiki centralise des informations utiles pour tous les apprenant(e)s de Becode.
