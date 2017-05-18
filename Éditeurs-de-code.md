@@ -31,9 +31,11 @@ Voici une sélection non-exhaustive des éditeurs de code les plus connus :
 
 ## Windows
 - [notepad++](https://notepad-plus-plus.org/fr/)
-
-Il y a aussi Komodo, NetBeans, Dreamweaver, Aptana, etc.
-
+- [Komodo](https://www.activestate.com/komodo-ide)
+- [NetBeans](https://netbeans.org/downloads/)
+- [Dreamweaver](http://www.adobe.com/be_fr/products/dreamweaver.html)
+- [Aptana](http://www.aptana.com/)
+- [Eclipse](https://www.eclipse.org/downloads/?)
 
 ## Articles
 - [Best Text Editor ?](https://www.codementor.io/mattgoldspink/best-text-editor-atom-sublime-vim-visual-studio-code-du10872i7)
