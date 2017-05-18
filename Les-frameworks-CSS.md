@@ -35,4 +35,4 @@ L’autre solution est de faire du responsive à la main en utilisant les [media
 - [Best responsive css frameworks for web design](https://www.awwwards.com/what-are-frameworks-22-best-responsive-css-frameworks-for-web-design.html)
 
 ## Outils
-- [Helium](https://github.com/geuis/helium-css) Il scanne votre site et montre les règles CSS non utilisés
+- [Helium](https://github.com/geuis/helium-css) _Il scanne votre site et montre les règles CSS non utilisés_
