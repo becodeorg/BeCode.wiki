@@ -5,9 +5,8 @@ Tu peux utiliser Ryver sur tous tes devices: via la webapp, l'application iphone
 ## Pour bien commencer sur Ryver
 1. [Télécharge Ryver](https://ryver.com/downloads/) sur tes devices favoris.
 2. Connecte-toi à notre communauté: `becode.ryver.com` muni soit d'un login et mot de passe, soit d'un lien reçu via email.
-3. Complète ton profil: indique bien ton prénom suivi de ton nom (nous sommes légion, alors `Petit Poney 2001` n'est pas efficace (pourtant dieu sait si je 3> les petits poneys) et une photo de ton visage.
+3. Complète ton profil: indique bien ton Prénom suivi de ton Nom (nous sommes légion, alors `Petit Poney 2001` n'est pas efficace (et pourtant dieu sait si je <3 les petits poneys) ainsi qu'une photo de ton visage, pour que tout le monde à Becode puisse t'identifier.
 4. Lis bien ce qui suit.
-
 
 ## Deux types de message: *Post* vs. *Chat*
 Par défaut, on envoie des messages sous forme de `Chat`. Mais il arrive parfois (même souvent en fait) que la discussion soit centrée sur un sujet bien défini. Dans ce cas, on peut créer un `Post` : soit directement, soit en convertissant un `Chat` message en `Post`, ce qui permet d'avoir un texte principal et un fil de commentaires associés au Post.  N'hésite pas à tester, à l'occasion.
