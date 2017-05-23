@@ -9,7 +9,7 @@ Tu peux utiliser Ryver sur tous tes devices: via la webapp, l'application iphone
 4. Lis bien ce qui suit.
 
 ## Deux types de message: *Post* vs. *Chat*
-Par défaut, on envoie des messages sous forme de `Chat`. Mais il arrive parfois (même souvent en fait) que la discussion soit centrée sur un sujet bien défini. Dans ce cas, on peut créer un `Post` : soit directement, soit en convertissant un `Chat` message en `Post`, ce qui permet d'avoir un texte principal et un fil de commentaires associés au Post.  N'hésite pas à tester, à l'occasion.
+Par défaut, on envoie des messages sous forme de `Chat`. Mais il arrive parfois (même souvent en fait) que la discussion soit centrée sur un sujet bien défini. Dans ce cas, on peut créer un `Post` : soit directement, soit en convertissant un `Chat` message en `Post`, ce qui permet d'avoir un texte principal et un fil de commentaires associés au [Post](http://support.ryver.com/what-makes-posts-powerful/).  N'hésite pas à tester, à l'occasion.
 
 ## Deux types d'endroits: *Forums* vs. *Teams*
 Il y a deux manières d'avoir des conversation collectives sur Ryver: via les "*teams*" et via les "*forums*".  
