@@ -15,9 +15,8 @@ Par défaut, on envoie des messages sous forme de `Chat`. Mais il arrive parfois
 Il y a deux manières d'avoir des conversation collectives sur Ryver: via les "*teams*" et via les "*forums*".  
 
 ### Différence entre Forums et Teams
-Les *forums* existent dans la durée et accessible à tout le monde. Les *teams* sont à vocation temporaire (sauf exception) et sont limités aux personnes invitées par le/la créat.eur/trice du *Team*.
+Les *forums* sont accessibles à tout le monde. Les *teams* sont limités aux personnes invitées par le/la créat.eur/trice du *Team*.
 
-### Teams
 Chaque classe (ou "promotion") a son propre *Team*: par exemple `bxcentral-promo1`, `anderlecht-promo1`. La plupart de tes messages iront probablement dans le *team* de ta classe.
 
 Si tu penses que ton message est intéressant pour l'ensemble de la communauté de Becode, alors publie-le dans un des forums:  
