@@ -1,4 +1,3 @@
-# The Ryver Rules
 Ryver est l'outil de communication interne à Becode. Il sert à la fois d'outil de messagerie instantanée (comme Whatsapp ou Skype), de messagerie privée et de communication collective, te permettant de partager avec des petits groupes ou avec l'entièreté des personnes impliquées dans Becode (les *octocats*, les *déformateurs* et les *magic dreamers* (aka le staff qui rend Becode possible)).  
 
 Tu peux utiliser Ryver sur tous tes devices: via la webapp, l'application iphone, ou Android. 
