@@ -25,9 +25,8 @@ La pratique de la Communication Non Violente nous aide à :
 ## En une image![CNV](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bonhomme_OSBD.svg/1280px-Bonhomme_OSBD.svg.png)
 
 
-## En Vidéos (un peu neuneu mais bon)
-https://www.youtube.com/watch?v=N-F6vwuW1eY
-https://www.youtube.com/watch?v=j4YBxdGsCdY
+## En Vidéo  
+https://www.youtube.com/watch?v=oZWOYtVHpkY   
 
 (source de ce résumé: http://cnvfrance.fr/communication-non-violente/)
 Un livre bref et pratique: https://www.amazon.fr/gp/product/2889115828/ref=ox_sc_mini_detail?ie=UTF8&psc=1
