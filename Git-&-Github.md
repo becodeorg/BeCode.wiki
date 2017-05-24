@@ -8,7 +8,7 @@ Utiliser un système de contrôle de version est indispensable en développement
 Git est plutôt dense, et complexe à prendre en main, donc prend le temps de lire et de tester. Chaque projet sur becode, de même que la Veille te donneront l'occasion de t'entraîner.
 
 ## Lire
-Commence par lire **attentivement** ce très bon tutoriel:
+Commence par lire **attentivement** ce très bon tutoriel en deux parties:
 - [GitHub For Beginners: Don’t Get Scared, Get Started](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/) 
 - [GitHub For Beginners: Commit, Push And Go](http://readwrite.com/2013/10/02/github-for-beginners-part-2/)
 
