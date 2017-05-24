@@ -1,0 +1,21 @@
+Utiliser un système de contrôle de version est indispensable en développement web. Il nous permet de revenir en arrière (comme les cailloux du petit Poucet), de tester du code sans polluer la base de code de production, cela nous donne un backup en cas de crash disk... Bref, c'est indispensable.
+
+![Escalader sans corde? Non merci!!](http://farm6.static.flickr.com/5277/5844897259_04ec35b460_b.jpg)
+
+C'est pour cela qu'il te faut apprendre à travailler avec Git et github.com est le service Git que nous utiliserons durant toute ta formation à Becode. Tu le retrouveras probablement en entreprise, donc tu ne seras pas dépaysé.
+
+Git est plutôt dense, et complexe à prendre en main, donc prend le temps de lire et de tester. Chaque projet sur becode, de même que la Veille te donneront l'occasion de t'entraîner.
+
+## Lire
+Commence par lire **attentivement** ce très bon tutoriel:
+- [GitHub For Beginners: Don’t Get Scared, Get Started](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/) 
+- [GitHub For Beginners: Commit, Push And Go](http://readwrite.com/2013/10/02/github-for-beginners-part-2/)
+
+## S'entrainer
+- Apprendre en essayant: [Try Git](https://try.github.io/)
+- Similaire, sur [CodeSchool](https://www.codeschool.com/courses/try-git)
+
+## Se rappeler
+- Comment on dit cela en git? [Voici une bonne référence](http://gitref.org)
+- [Le Git Guide, en Résumé](http://rogerdudler.github.io/git-guide/)
+- Le manuel (les 3 premiers chapitres suffisent) 
