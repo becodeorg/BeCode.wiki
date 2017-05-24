@@ -2,7 +2,8 @@ Utiliser un système de contrôle de version est indispensable en développement
 
 ![Escalader sans corde? Non merci!!](http://farm6.static.flickr.com/5277/5844897259_04ec35b460_b.jpg)
 
-C'est pour cela qu'il te faut apprendre à travailler avec Git et github.com est le service Git que nous utiliserons durant toute ta formation à Becode. Tu le retrouveras probablement en entreprise, donc tu ne seras pas dépaysé.
+**C'est pour cela qu'il te faut apprendre à travailler avec Git.**  
+[github.com](github.com) est le service Git que nous utiliserons durant toute ta formation à Becode. Tu le retrouveras probablement en entreprise, donc tu ne seras pas dépaysé.
 
 Git est plutôt dense, et complexe à prendre en main, donc prend le temps de lire et de tester. Chaque projet sur becode, de même que la Veille te donneront l'occasion de t'entraîner.
 
