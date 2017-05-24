@@ -15,6 +15,7 @@ Commence par lire **attentivement** ce très bon tutoriel en deux parties:
 ## S'entrainer
 - Apprendre en essayant: [Try Git](https://try.github.io/)
 - Similaire, sur [CodeSchool](https://www.codeschool.com/courses/try-git)
+- Chaque projet et exercice que tu fais dans le cadre de Becode est l'occasion de t'entraîner. N'attends pas qu'on te le demande!
 
 ## Se rappeler
 - Comment on dit cela en git? [Voici une bonne référence](http://gitref.org)
