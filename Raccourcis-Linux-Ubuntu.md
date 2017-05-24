@@ -2,6 +2,7 @@
 
 - Maximiser une fenêtre : **ALT + F10**
 - Réduire la fenêtre : **ALT + F9**
+- Passer d'une application à l'autre: ***ALT + TAB***   
 - Verrouiller l'écran : **ctrl + alt + l**
 - Redimensionner la fenêtre : **alt + f8**
 - Basculer sur un autre bureau : **ctrl + alt + fleche**
