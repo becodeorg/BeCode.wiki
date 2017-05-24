@@ -20,4 +20,4 @@ Commence par lire **attentivement** ce très bon tutoriel en deux parties:
 ## Se rappeler
 - Comment on dit cela en git? [Voici une bonne référence](http://gitref.org)
 - [Le Git Guide, en Résumé](http://rogerdudler.github.io/git-guide/)
-- Le manuel (les 3 premiers chapitres suffisent) 
+- Le [manuel](https://git-scm.com/book/en/v2) (les 3 premiers chapitres suffisent) 
