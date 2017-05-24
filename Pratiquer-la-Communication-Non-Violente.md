@@ -24,9 +24,11 @@ La pratique de la Communication Non Violente nous aide à :
 
 ## En une image![CNV](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bonhomme_OSBD.svg/1280px-Bonhomme_OSBD.svg.png)
 
-
 ## En Vidéo  
-https://www.youtube.com/watch?v=oZWOYtVHpkY   
+youtube: [Thomas d'Ansembourg: Cessez d'être gentil soyez vrai](https://www.youtube.com/watch?v=oZWOYtVHpkY)  
 
-(source de ce résumé: http://cnvfrance.fr/communication-non-violente/)
-Un livre bref et pratique: https://www.amazon.fr/gp/product/2889115828/ref=ox_sc_mini_detail?ie=UTF8&psc=1
+## A lire
+Un livre bref et pratique: [Petit cahier d'exercices de communication non-violente]( https://www.amazon.fr/gp/product/2889115828/ref=ox_sc_mini_detail?ie=UTF8&psc=1)
+
+## Sources
+http://cnvfrance.fr/communication-non-violente/
