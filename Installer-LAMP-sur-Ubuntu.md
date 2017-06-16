@@ -1,4 +1,4 @@
-Voici comment créer un environnement de développement complet, incluant le combo LAMP :  
+Voici comment créer un environnement de développement complet, incluant le combo LAMP:  
 - **L**inux (déjà là puisque Ubuntu est une distribution de Linux)  
 - **A**pache (le serveur web)  
 - **M**ySQL (le serveur de bases de données)  
