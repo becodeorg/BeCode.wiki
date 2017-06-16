@@ -24,7 +24,7 @@ pleins d'infos utiles sur ta version de PHP et sa configuration.
 */
 phpinfo();  
 ``` 
-7. CTRL+C pour quitter nano  
+7. CTRL+X pour quitter nano  
 8. Teste en visitant http://localhost/info.php  Tu devrais voir la page d'info de PHP. Il te permet également de voir où se trouve le fichier de configuration de php (`php.ini`) pour le cas où tu as besoin de le modifier.  
 
 Voilà! Par défaut, Apache "sert" le dossier se trouvant à `/var/www/html/` . 
