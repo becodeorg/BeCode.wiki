@@ -20,16 +20,16 @@ Voici comment créer un environnement de développement complet, incluant
 
 `sudo apt-get update`
 
-2. Installe le package complet
+2. Installe le package complet  
 `sudo apt-get install lamp-server^`  (n'oublie pas l'accent circonflexe!
 
 Il y aura une invitation à indiquer un mot de passe pour mysql. Crées-en un, note le quelque part où tu le retrouveras facilement en temps utile (evernote, google docs...) .
 
 3. Teste que ton serveur Apache fonctionne en allant sur [http://localhost/](http://localhost/) 
-4. Teste que PHP fonctionne en créant un fichier :
-`sudo touch /var/www/html/info.php` 
-`sudo nano /var/www/html/info.php`  
-5. Mets ceci dans le fichier: 
+4. Teste que PHP fonctionne en créant un fichier :  
+`sudo touch /var/www/html/info.php`   
+`sudo nano /var/www/html/info.php`   
+5. Mets ceci dans le fichier:   
 ```php 
 <?php 
 // Cette fonction génère une liste renseignant pleins d'infos utiles sur ta version de PHP et sa configuration
@@ -38,7 +38,8 @@ phpinfo();
 6. CTRL+C pour quitter nano
 7. Teste en visitant http://localhost/info.php  Tu devrais voir la page d'info de PHP. Il te permet également de voir où se trouve le fichier de configuration de php (`php.ini`) pour le cas où tu as besoin de le modifier.
 
-Voilà!
+Voilà! Par défaut, Apache "sert" le dossier se trouvant à `/var/www/html/` . Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accèdes à tout ce qui se trouve dans le dossier `/var/www/html/`.
+
 
 ## Source et informations complémentaires
 Notamment pour terminer la configuration de mySQL et créer ta première base de données
