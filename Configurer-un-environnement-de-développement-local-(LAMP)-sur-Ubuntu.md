@@ -1,15 +1,3 @@
-## Uniquement php
-
-Si tu dois juste tester un script PHP, tu peux simplement installer php, qui intègre un petit serveur de développement:  
-
-`sudo apt-get install php7.1`  
-
- puis lancer le serveur php de développement:  
-
-` php -S localhost:8000 -t /chemin/vers/le/dossier/a/servir/ ` 
-
-## Environnement LAMP complet
-
 Voici comment créer un environnement de développement complet, incluant  
 - Linux (déjà là puisque Ubuntu est une distribution de Linux)  
 - Apache (le serveur web)  
@@ -39,8 +27,8 @@ phpinfo();
 Voilà! Par défaut, Apache "sert" le dossier se trouvant à `/var/www/html/` . 
 Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accèdes à tout ce qui se trouve dans le dossier `/var/www/html/`.  C'est pour cela que l'on parle de "serveur web": un logiciel qui sert le contenu d'un dossier via une adresse URL. Comme eux:
 
-
 ![Serveurs](https://www.dropbox.com/s/cddxjf5lzzlp71n/server.jpg?dl=1)
+
 ## Source et informations complémentaires
 Notamment pour terminer la configuration de mySQL et créer ta première base de données
 https://www.jackreichert.com/2014/08/setting-up-an-ubuntu-desktop-lamp-development-server/ 
