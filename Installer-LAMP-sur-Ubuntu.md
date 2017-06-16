@@ -18,7 +18,9 @@ Voici comment créer un environnement de développement complet, incluant le com
 6. Mets ceci dans le fichier:   
 ```php 
 <?php 
-// Cette fonction génère une liste renseignant pleins d'infos utiles sur ta version de PHP et sa configuration
+/* Cette fonction génère une liste renseignant 
+pleins d'infos utiles sur ta version de PHP et sa configuration.
+*/
 phpinfo();  
 ``` 
 7. CTRL+C pour quitter nano  
