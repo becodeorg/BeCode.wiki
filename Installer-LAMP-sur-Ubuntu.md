@@ -43,9 +43,9 @@ Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accède
 ## Créer sa première base de données MySQL
 
 1. `mysql -u root -p `
-1. Il te demande le mot de passe: indique "user" (ou autre, selon ce que tu as spécifié ci-dessus)
-1. A partir de ce moment, le prompteur s'attend à recevoir des instructions selon la syntaxe SQL
-1. Créons une base de données que l'on baptise: "test":  `create database test; ` 
+1. Il te demande le mot de passe de l'utilisateur root. Indique "user" (ou autre, selon ce que tu as spécifié ci-dessus).  
+1. A partir de ce moment, le prompteur s'attend à recevoir des instructions selon la syntaxe SQL.  
+Créons une base de données que l'on baptise: "test":  `create database test; ` 
 
 À ce stade, tu as une base de données "test" vide. Utilise un outil tel que [HeidiSQL](https://www.heidisql.com/), [PhpMyAdmin](https://www.phpmyadmin.net/) ou [MySQL Workbench](https://www.mysql.com/products/workbench/) pour te faciliter la création des tables nécessaires.
 
