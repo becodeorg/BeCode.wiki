@@ -23,8 +23,7 @@ Voici comment créer un environnement de développement complet, incluant
 2. Installe le package complet  
 `sudo apt-get install lamp-server^`  (n'oublie pas l'accent circonflexe!)
 
-Il y aura une invitation à indiquer un mot de passe pour mysql. Crées-en un, note le quelque part où tu le retrouveras facilement en temps utile (evernote, google docs...) .
-
+Il y aura une invitation à indiquer un mot de passe pour mysql. Indique "user" ou choisis-en un autre mais alors, note le quelque part où tu le retrouveras facilement en temps utile (evernote, google docs...) .  
 3. Teste que ton serveur Apache fonctionne en allant sur [http://localhost/](http://localhost/) 
 4. Teste que PHP fonctionne en créant un fichier :  
 `sudo touch /var/www/html/info.php`   
