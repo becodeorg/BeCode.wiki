@@ -48,6 +48,6 @@ Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accède
 
 
 ### Source
-(jackreichert.com)[https://www.jackreichert.com/2014/08/setting-up-an-ubuntu-desktop-lamp-development-server/]
+[jackreichert.com](https://www.jackreichert.com/2014/08/setting-up-an-ubuntu-desktop-lamp-development-server/)
 
 
