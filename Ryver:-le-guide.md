@@ -57,7 +57,8 @@ On limite le nombre de forums au minimum nécessaire: ils sont accessibles à to
 
 - Tu peux utiliser du [markdown](http://support.ryver.com/markdown/) pour améliorer la clarté de tes messages.
 - Si ton message est HYPER important ET qu'il concerne TOUS les membres du groupe, tu peux faire un `@team`et chaque personne du Team/Forum recevra une notification. A utiliser avec modération...
-- Si ton message est d'intérêt général mais que tu veux qu'uniquement certaines personnes recoivent une notification, tu peux utiliser le signe `@` suivi immédiatement de leur pseudonyme.
+- Si ton message est d'intérêt général mais que tu veux qu'uniquement certaines personnes recoivent une notification, tu peux utiliser le signe `@` suivi immédiatement de leur pseudonyme. Par exemple:  
+> " Dis, @poneyrose et @zorro, on vous attend à la cuisine pour faire la vaisselle."
 
 
 Bon amusement sur Ryver (et partout ailleurs, d'ailleurs).
