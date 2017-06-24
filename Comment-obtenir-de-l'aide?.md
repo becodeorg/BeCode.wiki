@@ -14,7 +14,7 @@ Pour améliorer tes chances d'obtenir une réponse (sur un forum comme [stackove
 - qu'as-tu cherché sur internet?
 
 2. **Montre ton code**, à l'emplacement précis où tu bloques. Isole le problème en utilisant des outils comme 
-- [jsfiddle.com](http://jsfiddle.com) (problème HTML, CSS, JS)
+- [jsfiddle.net](https://jsfiddle.net/) (problème HTML, CSS, JS)
 - [sqlfiddle.com ](http://sqlfiddle.com)(problèmes de DB)
 - [phpio.net](http://phpio.net/) (problèmes de PHP)
 - ...  
