@@ -12,7 +12,7 @@ Pour améliorer tes chances d'obtenir une réponse (d'un collègue, sur un forum
 - qu'as-tu tenté comme solutions?
 - qu'as-tu cherché sur internet?
 
-2. **Montre ton code**, à l'emplacement précis où tu bloques. Isole le problème **SI** besoin est ( code trop complexe à aborder ) en utilisant des outils comme 
+2. **Montre ton code**, à l'emplacement précis où tu bloques. Isole le problème en utilisant des outils comme 
 - [jsfiddle.com](http://jsfiddle.com) (problème HTML, CSS, JS)
 - [sqlfiddle.com ](http://sqlfiddle.com)(problèmes de DB)
 - [phpio.net](http://phpio.net/) (problèmes de PHP)
