@@ -16,7 +16,7 @@ Pour améliorer tes chances d'obtenir une réponse (d'un collègue, sur un forum
 - [jsfiddle.com](http://jsfiddle.com) (problème HTML, CSS, JS)
 - [sqlfiddle.com ](http://sqlfiddle.com)(problèmes de DB)
 - [phpio.net](http://phpio.net/) (problèmes de PHP)
-- ...
+- ...  
 Cela nous aide à reproduire le problème.
 
 3. Tout en incluant ces informations, sois conscient(e) que tu parles à une personne déjà fort occupée et sois **concis** dans ta question. 
