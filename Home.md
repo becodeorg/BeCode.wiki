@@ -14,6 +14,8 @@ Commence par lire ces petits articles qui faciliteront ton quotidien d'octocat.
 
 Voilà pour l'essentiel. Il y a plein d'autres ressources utiles dans la colonne de droite.
 
+```
 (•_•)
 <)   )╯Regarde à droite ---->
 /    \
+``` 
