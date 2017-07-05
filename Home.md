@@ -11,3 +11,9 @@ Commence par lire ces petits articles qui faciliteront ton quotidien d'octocat.
 - Le [Terminal](https://github.com/becodeorg/BeCode/wiki/Commandes-du-Terminal)
 - [Git & Github](https://github.com/becodeorg/BeCode/wiki/Git-&-Github)
 - Bien utiliser [Ryver](https://github.com/becodeorg/BeCode/wiki/Ryver:-le-guide), notre outil de communication interne 
+
+Voilà pour l'essentiel. Il y a plein d'autres ressources utiles dans la colonne de droite.
+
+(•_•)
+<)   )╯Regarde à droite ---->
+/    \
