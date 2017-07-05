@@ -2,7 +2,7 @@ Ce Wiki centralise des informations utiles pour tous les apprenant(e)s de Becode
 
 ## Étudiant(e) = Octocat
 
-Alors tu es un(e) **_octocat_**. Certains de tes déformateurs les plus lunatiques préfèrent t'appeler ainsi, c'est plus poétique que "élève", "apprenant", "étudiant". 
+Tu viens t'upgrader à Becode? Alors tu es un(e) **_octocat_**. Certains de tes déformateurs les plus lunatiques préfèrent t'appeler ainsi, c'est plus poétique que "élève", "apprenant", "étudiant". 
 
 Commence par lire ces petits articles qui faciliteront ton quotidien d'octocat.
 
