@@ -6,7 +6,7 @@ Alors tu es un(e) **_octocat_**. Certains de tes déformateurs les plus lunatiqu
 
 Commence par lire ces petits articles qui faciliteront ton quotidien d'octocat.
 
-- Comment obtenir de l'aide?
+- Voici comment [obtenir de l'aide](https://github.com/becodeorg/BeCode/wiki/Comment-obtenir-de-l'aide%3F) sans être incommodant
 - Le [Terminal](https://github.com/becodeorg/BeCode/wiki/Commandes-du-Terminal)
 - [Git & Github](https://github.com/becodeorg/BeCode/wiki/Git-&-Github)
 - Bien utiliser [Ryver](https://github.com/becodeorg/BeCode/wiki/Ryver:-le-guide), notre outil de communication interne 
