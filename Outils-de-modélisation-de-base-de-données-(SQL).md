@@ -7,7 +7,7 @@ En général, il y a moyen de le connecter à ton serveur local et d'ainsi appli
 Il peut également générer automatiquement le code SQL nécessaire pour la création de ta base de données.
 
 ### Logiciel de MCD gratuit: DBeaver
-- [DBeaver](http://dbeaver.jkiss.org/): peu connu mais beaucoup plus stable. Nécessite d'installer le [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- [DBeaver](http://dbeaver.jkiss.org/): peu connu mais beaucoup plus stable que [MySql Workbench](https://www.mysql.com/products/workbench/). Nécessite d'installer le [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 ## Pour l'installer sur Ubuntu
 
