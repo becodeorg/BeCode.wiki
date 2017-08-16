@@ -7,7 +7,9 @@ En général, il y a moyen de le connecter à ton serveur local et d'ainsi appli
 Il peut également générer automatiquement le code SQL nécessaire pour la création de ta base de données.
 
 ### Logiciel de MCD gratuits
-- [MySql Workbench](https://www.mysql.com/products/workbench/) est le standard: gratuit, versatile mais parfois buggy et l'interface est peu intuitive.
+- [MySql Workbench](https://www.mysql.com/products/workbench/) est le standard: gratuit, versatile mais parfois buggy et l'interface est peu intuitive.  
+   - pour l'installer: `sudo apt-get install mysql-workbench`
+   - pour le lancer: `mysql-workbench`
 - [QuickDB](https://app.quickdatabasediagrams.com) permet de concevoir sa DB via un pseudocode simple et visualisé en temps réel.
 - [DBeaver](http://dbeaver.jkiss.org/): permet de visualiser (mais pas de modifier) une base de données existante. Nécessite d'installer le [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 - [SQL Power Architect](http://software.sqlpower.ca/page/architect_download_os): un peu fastidieux.
