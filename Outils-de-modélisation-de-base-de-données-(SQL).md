@@ -12,3 +12,4 @@ Il peut également générer automatiquement le code SQL nécessaire pour la cr�
    - pour le lancer: `mysql-workbench`
 - [QuickDB](https://app.quickdatabasediagrams.com) permet de concevoir sa DB via un pseudocode simple et visualisé en temps réel.
 - [DBeaver](http://dbeaver.jkiss.org/): permet de visualiser (mais pas de modifier) une base de données existante. Nécessite d'installer le [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- [ER diagram designer](https://inside.becode.org/tools/sql/) hébergé sur Inside.Becode.org (si jamais les autres outils chient dans la colle sur vos machines)
