@@ -89,7 +89,8 @@ Come * right now * me
 ![Giphy](https://media1.giphy.com/media/vxRJWOAghqjXG/giphy.gif)
 
 Voilà, c'est plus que suffisant pour maîtriser Google. Si tu veux, tu peux aller encore plus loin via ces deux sources :
-http://www.lifehack.org/articles/technology/20-tips-use-google-search-efficiently.html
-https://support.google.com/websearch/answer/134479?hl=en
+- [Lifehack: 20 tips to use google search efficiently](http://www.lifehack.org/articles/technology/20-tips-use-google-search-efficiently.html)
+- [Google Help: Search](https://support.google.com/websearch/answer/134479?hl=en)  
+- [Google Help: Search operators](https://support.google.com/websearch/answer/2466433)  
 
 🥇 
