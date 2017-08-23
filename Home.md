@@ -1,4 +1,5 @@
-Ce Wiki centralise des informations utiles pour tous les apprenant(e)s de Becode.
+Ce Wiki centralise des informations techniques utiles pour tous les apprenant(e)s de Becode.
+Pour le reste, c'est [ici](https://github.com/becodeorg/BeCode).
 
 ## Étudiant(e) = Octocat
 
@@ -12,7 +13,7 @@ Commence par lire ces petits articles qui faciliteront ton quotidien d'octocat.
 - [Git & Github](https://github.com/becodeorg/BeCode/wiki/Git-&-Github)
 - Bien utiliser [Ryver](https://github.com/becodeorg/BeCode/wiki/Ryver:-le-guide), notre outil de communication interne 
 
-Voilà pour l'essentiel. Il y a plein d'autres ressources utiles dans la colonne de droite.
+Voilà pour l'essentiel. Il y a pleins d'autres ressources utiles dans la colonne de droite.
 
 ```
 (•_•)
