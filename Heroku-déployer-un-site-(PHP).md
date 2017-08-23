@@ -22,3 +22,4 @@ Heroku hosts *apps* on the internet, not static websites. To get it to run your 
 6. Run `git push heroku master`
 
 Done! Visit your deployed single-page website, hosted by Heroku (as a fake PHP app ☺).
+[source : wh1tney](https://gist.github.com/wh1tney/2ad13aa5fbdd83f6a489)
