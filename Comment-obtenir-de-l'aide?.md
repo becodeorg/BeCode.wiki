@@ -1,6 +1,5 @@
 A Becode comme sur le web, on s'entraide, c'est obligé. Donc, nous aimerions t'aider.  
-Pour améliorer tes chances d'obtenir une réponse (sur un forum comme [stackoverflow.com],
- d'un collègue, (https://stackoverflow.com), ou en dernier recours, d'un déformateur), voici quelques conseils à suivre avant de poser ta question :
+Pour améliorer tes chances d'obtenir une réponse (sur un forum comme [stackoverflow.com](https://stackoverflow.com), d'un collègue, ou en dernier recours, d'un déformateur), voici quelques conseils à suivre avant de poser ta question :
 
 1. Vérifie que tu as d'abord **tout** tenté par toi-même.
 1. Décris ton problème **précisément:** 
