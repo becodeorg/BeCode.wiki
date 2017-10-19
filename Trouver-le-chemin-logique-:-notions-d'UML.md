@@ -38,7 +38,7 @@ Explique à un robot, via l' UML ce qu'il doit faire pour faire la vaisselle de 
 
 Réponses : 
 - [version low-fi](https://www.dropbox.com/s/40yer3nm8nnaglx/uml-pedro-rodriguez.jpg?dl=0)
-
+- [version mid-fi](https://www.dropbox.com/s/458mgtu3jpdt9b6/marie-ange-bouchat.jpg?dl=0)
 
 ### 2. Faire une omelette
 Explique à ton robot, via l' UML ce qu'il doit faire pour faire une bonne omelette aux lardons, un peu bâveuse.
