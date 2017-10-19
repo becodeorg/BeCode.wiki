@@ -20,6 +20,10 @@ Voici trois exercices graduels, du plus simple au plus conséquent.
 ### 1. Faire la vaisselle
 Explique à un robot, via l' UML ce qu'il doit faire pour faire la vaisselle de 52 couverts (assiettes, verres, fourchettes) et 3 casseroles, de sorte à commencer par le moins sale, et terminer par le plus sale (ce qui économise l'eau).
 
+Réponses : 
+- [version low-fi](https://www.dropbox.com/s/40yer3nm8nnaglx/uml-pedro-rodriguez.jpg?dl=0)
+
+
 ### 2. Faire une omelette
 Explique à ton robot, via l' UML ce qu'il doit faire pour faire une bonne omelette aux lardons, un peu bâveuse.
 
