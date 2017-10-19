@@ -48,9 +48,10 @@ Réponses :
 Explique à ton robot, via l' UML ce qu'il doit faire pour faire une bonne omelette aux lardons, un peu bâveuse.
 
 ### 3. Utiliser une cafetière
-Construis un diagramme d’activité représentant l’utilisation d’une cafetière électrique :
-– état initial : préparation de la cafetière
-– dernier état : Servir une tasse de café
+Construis un diagramme d’activité représentant l’utilisation d’une cafetière électrique :  
+
+– état initial : préparation de la cafetière  
+– dernier état : Servir une tasse de café  
 
 ### 4. Logiciel de gestion des réparations
 Le logiciel de gestion des réparations est destiné en priorité au chef d'atelier, il devra lui permettre de saisir les fiches de réparations et le travail effectué par les divers employés de l'atelier. Pour effectuer leur travail, les mécaniciens et autres employés de l'atelier vont chercher des pièces de rechange au magasin. Lorsque le logiciel sera installé, les magasiniers ne fourniront des pièces que pour les véhicules pour lesquels une fiche de réparation est ouverte ; ils saisiront directement les pièces fournies depuis un terminal installé au magasin.  
