@@ -9,7 +9,20 @@ Système visuel simple basé sur des rectangles, des flèches et des losanges, p
 ## Comment faire ?
 1. Identifier l'étape initiale (au dessus de la feuille)
 2. Identifier l'étape finale (en bas de la feuille)
-3. Commencer par la première étape, la représenter par une boite. Descendre au fur et à mesure. Lorsque vous rencontrez une condition, l'exprimer dans un losange, avec une flèche pour représenter chaque issue possible de la condition (chaque flux d'information).
+3. Commencer par la première étape, la représenter par une boite. 
+
+|     PREPARER      |
+|-------------------|
+
+Tu peux si tu veux détailler un peu ce qu'elle contient, et ainsi augmenter la résolution de ton graphique. (Aller du low-fi au high-fi).
+
+|     PREPARER      |
+|-------------------|
+| nettoyer_evier(); |
+| mettre_savon();   |
+| remplir_eau();    |
+
+Descendre au fur et à mesure. Lorsque vous rencontrez une condition, l'exprimer dans un losange, avec une flèche pour représenter chaque issue possible de la condition (chaque flux d'information).
 4. Procéder jusqu'à ce que vous atteigniez effectivement l'état final au bas de la feuille.
 
 Ensuite, libre à vous d'itérer sur votre schéma avec du pseudocode là où c'est nécessaire. De la sorte, vous clarifiez pour vous même et l'équipe le chemin à parcourir pour réaliser l'application.
