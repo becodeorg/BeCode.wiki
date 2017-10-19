@@ -25,3 +25,8 @@ Lorsqu'une réparation est terminée, le chef d'atelier va essayer la voiture.
 Pour créer une fiche de réparation, le chef d’atelier saisit les critères de recherche de voitures dans le système. Le logiciel de gestion des réparations lui donne la liste des voitures correspondant aux critères entrés. Si la voiture existe, le chef d’atelier va sélectionner la voiture. Le logiciel va, ensuite, fournir les informations sur le véhicule. Si la voiture est sous garantie, le chef devra saisir la date de demande de réparation. Si la voiture n’existe pas, le chef va saisir les informations concernant ce nouveau véhicule. Dans tous les cas, le chef d’atelier devra saisir la date de réception et de restitution. Si le dommage de la voiture est payé par l’assurance, le logiciel va fournir une liste d’assurances au chef d’atelier. Ce dernier sélectionnera l’assurance adéquate. Enfin, le logiciel enregistre la fiche de réparation.
 
 2. **Crée un diagramme d’activité pour le use case « Créer une fiche de réparation »**
+
+
+## Aller plus loin
+
+- [(youtube) The Big Bang Theory: The Friendship Algorithm](https://www.youtube.com/watch?v=k0xgjUhEG3U)
