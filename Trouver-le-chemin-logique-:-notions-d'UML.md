@@ -1,10 +1,14 @@
 ## UML
-Système visuel simple basé sur des rectangles, des flèches et des losanges, pour représenter un flux d'information, d'un état initial à un Etat final.
+Système visuel simple basé sur des rectangles, des flèches et des losanges, pour représenter un flux d'information, d'un état initial à un Etat final. On appelle ces schéma des **diagramme d'activité**. Ne me demande pas pourquoi.
 
 ## vocabulaire visuel 
 1. rectangle + label (verbe d'action) : Etat de l'application
 2. flèche (+ label si nécessaire, décrivant le flux d'information)
 3. losange (condition : X flèches qui en partent selon le nombre de cas possibles)
+
+## Exemple: diagramme d'activité d'un terminal bancaire
+
+![diagramme d'activité d'un terminal bancaire](https://www.dropbox.com/s/kepnlp6qgd4u241/uml-exemple-carte-bancaire.png?dl=1)
 
 ## Comment faire ?
 1. Identifier l'étape initiale (au dessus de la feuille)
@@ -22,7 +26,7 @@ Tu peux si tu veux détailler un peu ce qu'elle contient, et ainsi augmenter la 
 | mettre_savon();   |
 | remplir_eau();    |
 
-Descendre au fur et à mesure. Lorsque vous rencontrez une condition, l'exprimer dans un losange, avec une flèche pour représenter chaque issue possible de la condition (chaque flux d'information).
+Descendre au fur et à mesure en déduisant les étapes une après l'autre. N'hésite pas à remettre au propre si tu fais bcp de ratures. Lorsque tu rencontres une condition, exprime-la dans un losange, avec une flèche pour représenter chaque issue possible de la condition (chaque flux d'information).
 
 4. Procéder jusqu'à ce que vous atteigniez effectivement l'état final au bas de la feuille.
 
