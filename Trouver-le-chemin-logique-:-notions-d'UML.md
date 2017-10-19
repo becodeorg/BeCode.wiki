@@ -8,7 +8,7 @@ Système visuel simple basé sur des rectangles, des flèches et des losanges, p
 
 ## Exemple: diagramme d'activité d'un terminal bancaire
 
-![diagramme d'activité d'un terminal bancaire](https://www.dropbox.com/s/kepnlp6qgd4u241/uml-exemple-carte-bancaire.png?dl=1)
+![diagramme d'activité d'un terminal bancaire](https://image.ibb.co/ioXRJ6/uml_exemple_carte_bancaire.png)  
 
 ## Comment faire ?
 1. Identifier l'étape initiale (au dessus de la feuille)
