@@ -64,3 +64,4 @@ Pour créer une fiche de réparation, le chef d’atelier saisit les critère
 ## Aller plus loin
 
 - [(youtube) The Big Bang Theory: The Friendship Algorithm](https://www.youtube.com/watch?v=k0xgjUhEG3U)
+- [Réaliser des Diagrammes d'activité](http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites)
