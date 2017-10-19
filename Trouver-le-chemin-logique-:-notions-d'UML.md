@@ -23,9 +23,12 @@ Tu peux si tu veux détailler un peu ce qu'elle contient, et ainsi augmenter la 
 | remplir_eau();    |
 
 Descendre au fur et à mesure. Lorsque vous rencontrez une condition, l'exprimer dans un losange, avec une flèche pour représenter chaque issue possible de la condition (chaque flux d'information).
+
 4. Procéder jusqu'à ce que vous atteigniez effectivement l'état final au bas de la feuille.
 
-Ensuite, libre à vous d'itérer sur votre schéma avec du pseudocode là où c'est nécessaire. De la sorte, vous clarifiez pour vous même et l'équipe le chemin à parcourir pour réaliser l'application.
+5. Du low-fi au high-fi . Ensuite, libre à vous d'itérer sur votre schéma avec du pseudocode là où c'est nécessaire et ainsi augmenter la résolution de votre schéma UML, vous rapprochant ainsi du code, progressivement. 
+
+En procédant de la sorte, vous clarifiez pour vous même et l'équipe le chemin à parcourir pour réaliser l'application. Vous déconstruisez un gros problème insoluble en petits problèmes digestes.
 
 ## Exercices 
 Voici trois exercices graduels, du plus simple au plus conséquent.
