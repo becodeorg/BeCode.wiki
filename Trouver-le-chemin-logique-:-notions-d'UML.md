@@ -65,4 +65,5 @@ Pour créer une fiche de réparation, le chef d’atelier saisit les critères d
 ## Aller plus loin
 
 - [(developpez.com) Réaliser des diagrammes d'activité](http://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-activites)
+- [(lucidchart.com) UML Tutorial](https://www.lucidchart.com/pages/uml-tutorial)
 - [(youtube) The Big Bang Theory: The Friendship Algorithm](https://www.youtube.com/watch?v=k0xgjUhEG3U)
