@@ -18,6 +18,6 @@ Pour améliorer tes chances d'obtenir une réponse (sur un forum comme [stackove
 - [phpio.net](http://phpio.net/) (problèmes de PHP)
 - ...  
 
-Cela nous aide à reproduire le problème.
+Cela nous aidera à reproduire le problème.
 
-3. Tout en incluant ces informations, sois conscient(e) que tu parles à une personne déjà fort occupée et sois **concis** dans ta question. 
+3. Tout en incluant ces informations, sois conscient·e que tu parles à une personne déjà fort occupée et sois **concis·e** dans ta question. 
