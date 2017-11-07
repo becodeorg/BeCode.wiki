@@ -5,7 +5,7 @@ Tu peux utiliser Ryver sur tous tes devices: via la webapp, l'application iphone
 ## Pour bien commencer sur Ryver
 1. [Télécharge Ryver](https://ryver.com/downloads/) sur tes devices favoris.
 2. Connecte-toi à notre communauté: `becode.ryver.com` muni soit d'un login et mot de passe, soit d'un lien reçu via email.
-3. Complète ton profil: indique bien ton Prénom suivi de ton Nom (nous sommes légion, alors `Petit Poney 2001` n'est pas efficace (et pourtant dieu sait si je <3 les petits poneys) ainsi qu'une photo de ton visage, pour que tout le monde à Becode puisse t'identifier.
+3. Complète ton profil: indique bien ton Prénom suivi de ton Nom (nous sommes légion, alors `Petit Poney 2001` n'est pas efficace (et pourtant dieu sait si on `<3` les petits poneys) ainsi qu'une photo de ton visage, pour que tout le monde à BeCode puisse t'identifier.
 4. Lis bien ce qui suit.
 
 ## Deux types de message: *Post* vs. *Chat*
