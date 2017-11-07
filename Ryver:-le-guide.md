@@ -49,6 +49,8 @@ On limite le nombre de forums au minimum nécessaire: ils sont accessibles à to
 - Veille : pour partager les infos liées aux veilles du matin
 
 ## Tips & Tricks
+
+- Pour passer rapidement d'un forum à un team à un utilisateur en particulier : `CTRL + K`
 - Utilise des **hashtags** (idem que sur Facebook, Twitter, ...) pour "classifier" ta publication. Par exemple, dans le message suivant...
   
 >Voici des tutoriels qui expliquent bien le positionnement #css et les sélecteurs #jquery [https://www.alsacreations.com/tuto/liste/2-CSS](https://www.alsacreations.com/tuto/liste/2-CSS) 
