@@ -1,4 +1,4 @@
-Si lorsque vous testez un script php vous obtenez une page blanche, c'est qu'il y a probablement une erreur dans votre script et que l'affichage des erreurs est désactivé dans le fichier de configuration de PHP (le fichier php.ini).  
+Si lorsque tu testes un script php tu obtiens une page blanche, c'est qu'il y a probablement une erreur dans ton script et que l'affichage des erreurs est désactivé dans le fichier de configuration de PHP (le fichier php.ini).  
 ## Solution 1 : php.ini
 Le plus dur est de localiser ce fameux fichier `php.ini`. Le mieux est de créer un fichier qui contient simplement un appel à la fonction `phpinfo();`
 1. créer un fichier `info.php` et mettre dedans : 
@@ -37,10 +37,13 @@ Voici à quoi cela ressemble dans le code de la page
 6. Modifier `display_errors = Off` et remplacer par `display_errors = On`
 7. Enregistrer votre fichier php.ini
 8. Relancer vos serveurs Apache (et éventuellement php-fpm)
+
 ```
 sudo /opt/lampp/lampp start
 ```
+
 ou
+
 ```
 sudo service apache2 restart
 sudo service php7.0-fpm restart
