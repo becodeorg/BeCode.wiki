@@ -33,4 +33,4 @@ Quand vous êtes contrarié, agacé, énervé, triste, etc :
 
 Plus d'info sur la [CNV](http://www.agnes.typepad.com/blog/2010/09/communiquer-de-mani%C3%A8re-non-violente-en-4-%C3%A9tapes.html).
 
-![](https://www.dropbox.com/s/eefwsztzvl4i257/truth-will-set-you-free.gif)
+![Truth Will Set You Free](./assets/truth-will-set-you-free.gif)
