@@ -32,3 +32,5 @@ Quand vous êtes contrarié, agacé, énervé, triste, etc :
 
 
 Plus d'info sur la [CNV](http://www.agnes.typepad.com/blog/2010/09/communiquer-de-mani%C3%A8re-non-violente-en-4-%C3%A9tapes.html).
+
+![Giphy](https://media0.giphy.com/media/5wWf7GR2nhgamhRnEuA/giphy.gif)
