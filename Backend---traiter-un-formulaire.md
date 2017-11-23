@@ -1,8 +1,4 @@
-# Backend form processing
-
-
-
-Le traitement d'un input externe doit TOUJOURS passer par ces 3 étapes, et dans cet ordre.
+Le traitement d'un input externe (par exemple via un formulaire html) doit TOUJOURS passer par ces 3 étapes, et dans cet ordre.
 
 1. Sanitiser
 2. Valider
