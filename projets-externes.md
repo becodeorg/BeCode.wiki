@@ -26,11 +26,12 @@ Le coach prend contact avec le client et organise une réunion initiale servant 
 
 Lors de cette phase, il est important de clarifier avec le client :  
 
-- client = expert du problème, BeCode = expert de la solution
-- objectifs du projet en terme pédagogique et business
-- KPI : quels indicateurs permettront de décider si le projet est un succès ou échec ?
-- Target audience: ses profils, ses besoins et motivations
-- Technique : quid maintenance, hosting, services, quid mise à jour (fréquence, qui fera les mises à jour du contenu) ?
+- **Collaboration** :  client = expert du problème (le "pourquoi"), BeCode = expert de la solution (le "quoi" et le "comment")
+- **Objectifs** du projet en terme pédagogique et business
+- **KPI** : quels indicateurs permettront de décider si le projet est un succès ou échec ?
+- **Target audience** : ses profils, ses besoins et motivations
+- **Technique** : quid maintenance, hosting, services, quid mise à jour (fréquence, qui fera les mises à jour du contenu) ?
+- **Deadline** : le projet est-il réalisable dans le temps d'une promotion ou faut-il le séquencer sur plusieurs promotions ?
 
 ### 2. Information Architecture
 
