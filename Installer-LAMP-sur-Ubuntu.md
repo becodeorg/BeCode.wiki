@@ -30,7 +30,7 @@ phpinfo();
 Voilà! Par défaut, Apache "sert" le dossier se trouvant à `/var/www/html/` . 
 Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accèdes à tout ce qui se trouve dans le dossier `/var/www/html/`.  C'est pour cela que l'on parle de "serveur web": un logiciel qui sert le contenu d'un dossier via une adresse URL. Comme eux:
 
-![Serveurs](https://www.dropbox.com/s/cddxjf5lzzlp71n/server.jpg?dl=1)
+![Serveurs](/becodeorg/BeCode/blob/master/img/server.jpg)
 
 ## Gestion des permissions
 1. Il faut à présent donner des droits d'écriture, de lecture et d'exécution suffisant dans le dossier servi par le serveur Apache à son utilisateur (normalement il s'appelle : `www-data`)
@@ -48,8 +48,6 @@ Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accède
 Créons une base de données que l'on baptise: "test":  `create database test; ` 
 
 À ce stade, tu as une base de données "test" vide. Utilise un outil tel que [HeidiSQL](https://www.heidisql.com/), [PhpMyAdmin](https://www.phpmyadmin.net/) ou [MySQL Workbench](https://www.mysql.com/products/workbench/) pour te faciliter la création des tables nécessaires.
-
-
 
 ### Source
 [jackreichert.com](https://www.jackreichert.com/2014/08/setting-up-an-ubuntu-desktop-lamp-development-server/)
