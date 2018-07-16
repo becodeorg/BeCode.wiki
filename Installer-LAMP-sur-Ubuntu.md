@@ -47,7 +47,7 @@ Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accède
 1. A partir de ce moment, le prompteur s'attend à recevoir des instructions selon la syntaxe SQL.  
 Créons une base de données que l'on baptise: "test":  `create database test; ` 
 
-À ce stade, tu as une base de données "test" vide. Utilise un outil tel que [HeidiSQL](https://www.heidisql.com/), [PhpMyAdmin](https://www.phpmyadmin.net/) ou [MySQL Workbench](https://www.mysql.com/products/workbench/) pour te faciliter la création des tables nécessaires.
+À ce stade, tu as une base de données "test" vide. Utilise un outil tel que [PhpMyAdmin](https://www.phpmyadmin.net/) ou [MySQL Workbench](https://www.mysql.com/products/workbench/) pour te faciliter la création des tables nécessaires.
 
 ### Source
 [jackreichert.com](https://www.jackreichert.com/2014/08/setting-up-an-ubuntu-desktop-lamp-development-server/)
