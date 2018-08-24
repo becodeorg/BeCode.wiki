@@ -2,7 +2,7 @@ Voici une liste des frameworks CSS libres et **gratuits** permettant de mettre e
 
 La liste ci-dessous n’est pas exhaustive mais recense les principales librairies open-source que vous pourrez trouver. 
 
-## Comment choisir, entre un framework léger et un hyper développé ?
+## Framework léger ou hyper-développé, comment choisir ?
 
 Personnellement (c'est Alexandre à l'appareil), j'analyse la nature du projet : si tu dois faire une (SPA)[https://fr.wikipedia.org/wiki/Application_web_monopage) qui n'est pas destinée à évoluer dans le temps, je privilégie un microframework et je ne garde que les modules que j'utilise (merci SASS).  
 Si par contre, le projet va avoir une longue durée de vie et est appelé à être régulièrement mis à jour (par exemple, un extranet ou un ERM) alors j'opte plutôt pour un framework très complet.
