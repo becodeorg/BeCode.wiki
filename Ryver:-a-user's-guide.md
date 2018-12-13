@@ -5,7 +5,7 @@ You can use Ryver on all your devices: via the webapp, the iphone application, o
 ## To get started on Ryver
 1. [Download Ryver](https://ryver.com/downloads/) on your favorite devices.
 2. Connect to our community: `becode.ryver.com` with either a login and password or a link received via email.
-3. Complete your profile: indicate your First Name followed by your Last Name (we are legion, so `Petit Poney 2001` is not effective (and yet God knows if we `<3` the little ponies) as well as a picture of your face, so that everyone at BeCode can identify you.
+3. Complete your profile: indicate your First Name followed by your Last Name (we are legion, so `Little Poney 2001` is not effective (and yet God knows a much we `<3` the little ponies) as well as a picture of your face, so that everyone at BeCode can identify you.
 4. Read the following carefully.
 
 ## Two types of messages: *Post* vs. *Chat*
@@ -59,5 +59,3 @@ The number of forums is limited to the minimum necessary: they are accessible to
 
 - You can use[markdown](http://support.ryver.com/markdown/) to improve the clarity of your messages.
 - If your message is HYPER important AND concerns ALL members of the community, please contact us.
-
-Translated with www.DeepL.com/Translator
