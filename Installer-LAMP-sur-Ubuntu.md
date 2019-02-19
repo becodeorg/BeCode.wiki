@@ -29,12 +29,12 @@ sudo nano /var/www/html/info.php
 
 6. Mets ceci dans le fichier:   
 ```php 
-<?php 
-/* 
-Cette fonction génère une liste renseignant 
+<?php
+/*
+Cette fonction génère une liste renseignant
 pleins d'infos utiles sur ta version de PHP et sa configuration.
 */
-phpinfo();  
+phpinfo();
 ``` 
 7. CTRL+X pour quitter nano  
 8. Teste en visitant http://localhost/info.php  Tu devrais voir la page d'info de PHP. Il te permet également de voir où se trouve le fichier de configuration de php (`php.ini`) pour le cas où tu as besoin de le modifier.  
