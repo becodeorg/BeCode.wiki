@@ -58,7 +58,7 @@ Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accède
 
 1. Connecte toi avec les droits root: `sudo mysql -u root`
 2. A partir de ce moment, le prompteur s'attend à recevoir des instructions selon la syntaxe SQL.  
-Créons une base de données que l'on baptise: "test":  `create database test; ` 
+Créons une base de données que l'on baptise "test":  `create database test; ` 
 3. Ensuite crée un utilisateur qui a les droits sur la base en lui donnant un mot de passe: `GRANT ALL ON test.* TO 'user' IDENTIFIED BY 'password';`
 4. Teste la connection avec MySQL en tapant la commande suivante (entre `password` quand il te demande un mot de passe): `mysql -u user -p`
 
