@@ -19,9 +19,8 @@ sudo tasksel install lamp-server
 
 (n'oublie pas l'accent circonflexe!)   
 
-3. Il y aura une invitation à indiquer un mot de passe pour mysql. Indique "user" ou choisis-en un autre mais alors, note le quelque part où tu le retrouveras facilement en temps utile (evernote, google docs...) .  
-4. Teste que ton serveur Apache fonctionne en allant sur [http://localhost/](http://localhost/)  
-5. Teste que PHP fonctionne en créant un fichier :  
+3. Teste que ton serveur Apache fonctionne en allant sur [http://localhost/](http://localhost/)  
+4. Teste que PHP fonctionne en créant un fichier :  
 `sudo touch /var/www/html/info.php`   
 `sudo nano /var/www/html/info.php`   
 
