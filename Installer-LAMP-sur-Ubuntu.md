@@ -56,7 +56,7 @@ Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accède
 
 ## Créer sa première base de données MySQL
 
-1. `sudo mysql -u root`
+1. Connecte toi avec les droits root: `sudo mysql -u root`
 2. A partir de ce moment, le prompteur s'attend à recevoir des instructions selon la syntaxe SQL.  
 Créons une base de données que l'on baptise: "test":  `create database test; ` 
 3. Ensuite crée un utilisateur qui a les droits sur la base en lui donnant un mot de passe: `GRANT ALL ON test.* TO 'user' IDENTIFIED BY 'password';`
