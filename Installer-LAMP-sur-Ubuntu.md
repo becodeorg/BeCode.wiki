@@ -14,7 +14,7 @@ sudo apt install tasksel
 2. Installe le package complet   
 
 ```bash
-sudo apt-get install lamp-server^
+sudo tasksel install lamp-server
 ``` 
 
 (n'oublie pas l'accent circonflexe!)   
