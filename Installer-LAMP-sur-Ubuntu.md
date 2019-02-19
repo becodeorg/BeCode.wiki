@@ -4,11 +4,21 @@ Voici comment créer un environnement de développement complet, incluant le com
 - **M**ySQL (le serveur de bases de données)  
 - **P**HP (logiciel Middleware (comparable à python, ruby, asp, ...)  
 
-1. Vérifie que ton système est à jour  
-`sudo apt-get update`  
+1. Vérifie que ton système est à jour et installe taskel
+
+```bash
+sudo apt update
+sudo apt install tasksel
+```
 
 2. Installe le package complet   
-`sudo apt-get install lamp-server^`  (n'oublie pas l'accent circonflexe!)   
+
+```bash
+sudo apt-get install lamp-server^
+``` 
+
+(n'oublie pas l'accent circonflexe!)   
+
 3. Il y aura une invitation à indiquer un mot de passe pour mysql. Indique "user" ou choisis-en un autre mais alors, note le quelque part où tu le retrouveras facilement en temps utile (evernote, google docs...) .  
 4. Teste que ton serveur Apache fonctionne en allant sur [http://localhost/](http://localhost/)  
 5. Teste que PHP fonctionne en créant un fichier :  
