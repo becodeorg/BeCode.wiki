@@ -20,9 +20,12 @@ sudo tasksel install lamp-server
 (n'oublie pas l'accent circonflexe!)   
 
 3. Teste que ton serveur Apache fonctionne en allant sur [http://localhost/](http://localhost/)  
-4. Teste que PHP fonctionne en créant un fichier :  
-`sudo touch /var/www/html/info.php`   
-`sudo nano /var/www/html/info.php`   
+4. Teste que PHP fonctionne en créant un fichier :
+
+```bash
+sudo touch /var/www/html/info.php
+sudo nano /var/www/html/info.php
+```
 
 6. Mets ceci dans le fichier:   
 ```php 
