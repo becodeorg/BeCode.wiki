@@ -2,7 +2,9 @@ Voici comment créer un environnement de développement complet, incluant le com
 - **L**inux (déjà là puisque Ubuntu est une distribution de Linux)  
 - **A**pache (le serveur web)  
 - **M**ySQL (le serveur de bases de données)  
-- **P**HP (logiciel Middleware (comparable à python, ruby, asp, ...)  
+- **P**HP (logiciel Middleware (comparable à python, ruby, asp, ...)
+
+Cette version a été testée sous Ubuntu 18.04.
 
 1. Vérifie que ton système est à jour et installe taskel
 
