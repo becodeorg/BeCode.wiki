@@ -40,24 +40,6 @@ phpinfo();
 ``` 
 7. CTRL+X pour quitter nano  
 8. Teste en visitant http://localhost/info.php  Tu devrais voir la page d'info de PHP. Il te permet également de voir où se trouve le fichier de configuration de php (`php.ini`) pour le cas où tu as besoin de le modifier.
-9. Maintenant configure ton MySQL en t'y connectant avec les droits root comme ceci:
-
-```bash
-sudo mysql -u root
-```
-
-10. Copie-colle le script suivant dans l'invité de commande de MySQL pour créer les accès:
-
-```sql
-CREATE DATABASE user;
-GRANT ALL ON user.* TO 'user' IDENTIFIED BY 'user';
-```
-
-11. Teste la connection avec MySQL en tapant la commande suivante (entre `user` quand il te demande un mot de passe):
-
-```bash
-mysql -u user -p
-```
 
 Voilà! Par défaut, Apache "sert" le dossier se trouvant à `/var/www/html/` . 
 Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accèdes à tout ce qui se trouve dans le dossier `/var/www/html/`.  C'est pour cela que l'on parle de "serveur web": un logiciel qui sert le contenu d'un dossier via une adresse URL. Comme eux:
@@ -74,10 +56,15 @@ Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accède
 
 ## Créer sa première base de données MySQL
 
-1. `mysql -u root -p `
-1. Il te demande le mot de passe de l'utilisateur root. Indique "user" (ou autre, selon ce que tu as spécifié ci-dessus).  
-1. A partir de ce moment, le prompteur s'attend à recevoir des instructions selon la syntaxe SQL.  
+1. `sudo mysql -u root`
+2. A partir de ce moment, le prompteur s'attend à recevoir des instructions selon la syntaxe SQL.  
 Créons une base de données que l'on baptise: "test":  `create database test; ` 
+3. Ensuite crée un utilisateur qui a les droits sur la base en lui donnant un mot de passe: `GRANT ALL ON test.* TO 'user' IDENTIFIED BY 'password';`
+4. Teste la connection avec MySQL en tapant la commande suivante (entre `password` quand il te demande un mot de passe):
+
+```bash
+mysql -u user -p
+```
 
 À ce stade, tu as une base de données "test" vide. Utilise un outil tel que [PhpMyAdmin](https://www.phpmyadmin.net/) ou [MySQL Workbench](https://www.mysql.com/products/workbench/) pour te faciliter la création des tables nécessaires.
 
