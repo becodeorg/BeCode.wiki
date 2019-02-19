@@ -60,11 +60,7 @@ Autrement dit, quand tu tapes `http://localhost/`dans ton navigateur, tu accède
 2. A partir de ce moment, le prompteur s'attend à recevoir des instructions selon la syntaxe SQL.  
 Créons une base de données que l'on baptise: "test":  `create database test; ` 
 3. Ensuite crée un utilisateur qui a les droits sur la base en lui donnant un mot de passe: `GRANT ALL ON test.* TO 'user' IDENTIFIED BY 'password';`
-4. Teste la connection avec MySQL en tapant la commande suivante (entre `password` quand il te demande un mot de passe):
-
-```bash
-mysql -u user -p
-```
+4. Teste la connection avec MySQL en tapant la commande suivante (entre `password` quand il te demande un mot de passe): `mysql -u user -p`
 
 À ce stade, tu as une base de données "test" vide. Utilise un outil tel que [PhpMyAdmin](https://www.phpmyadmin.net/) ou [MySQL Workbench](https://www.mysql.com/products/workbench/) pour te faciliter la création des tables nécessaires.
 
